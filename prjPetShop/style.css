@@ -1,0 +1,85 @@
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.areaForms {
+    background-color: rgb(255, 255, 255);
+    width: 350px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #2874d0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #15549e;
+}
+
+.pinta{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    background-color: black;
+    position: absolute;
+    z-index: -1;
+    pointer-events: none; 
+}
+
+.pinta1{
+    top: -50px;
+}
+
+.pinta2{
+    top: 12px;
+    right: 30px;
+}
+
+.pinta3{
+    bottom: 40px;
+    left: 133px;
+}
+
+.pinta4{
+    bottom: 20px;
+    right: 250px;
+}
+
+.pinta5{
+    bottom: 300px;
+    left: 426px;
+}
