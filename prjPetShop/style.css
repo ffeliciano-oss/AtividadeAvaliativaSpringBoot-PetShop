@@ -1,7 +1,7 @@
 
 body {
     font-family: Arial;
-    background-color: #f2f2f2;
+    background-color: #d8d6d6;
     margin: 0;
     overflow-x: hidden;
     position: relative;
@@ -44,6 +44,21 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+
+select{
+    width: 100%;
+    padding: 5px;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+.fem{
+    color: deeppink;
+}
+
+.male{
+    color: rgb(112, 112, 247);
 }
 
 button:hover {
